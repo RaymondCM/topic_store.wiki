@@ -7,7 +7,7 @@
 Run the below on your database directory to change its permissions.
 
 ```bash
-`sudo -S -u ${USER} chown -R "$(id -u):$(id -g)" .ros/topic_store/database/`
+sudo -S -u ${USER} chown -R "$(id -u):$(id -g)" .ros/topic_store/database/
 ```
 </details>
 
